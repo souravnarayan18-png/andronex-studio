@@ -1,0 +1,1181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b14">
+
+    <title>Orvyn Extraordinary Features | Andronex Studio</title>
+
+    <meta name="description"
+        content="Explore Orvyn AI's command ecosystem, mini tools, AI image generation, persistent memory, multi-model intelligence and Gemini API configuration.">
+
+    <meta name="author" content="Andronex Studio">
+
+    <link rel="canonical"
+        href="https://souravnarayan18-png.github.io/andronex-studio/extraordinary-features.html">
+
+    <link rel="icon" type="image/png" href="andronex-logo.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Beyond Chat | Orvyn AI">
+    <meta property="og:description"
+        content="Discover the extraordinary features and command ecosystem of Orvyn AI.">
+    <meta property="og:url"
+        content="https://souravnarayan18-png.github.io/andronex-studio/extraordinary-features.html">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #070b14;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .container {
+            width: min(1100px, 100%);
+            margin: auto;
+            padding: 30px 18px 60px;
+        }
+
+        /* BACK LINK */
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 28px;
+            color: #aab8cc;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-link:hover {
+            color: #67e8f9;
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 75px 22px;
+
+            border: 1px solid #16445a;
+            border-radius: 25px;
+
+            background:
+                radial-gradient(
+                    ellipse at 50% 0%,
+                    rgba(0, 190, 255, 0.22),
+                    transparent 65%
+                ),
+                linear-gradient(145deg, #102638, #090e1b 75%);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            top: -130px;
+            right: -80px;
+            border-radius: 50%;
+            background: rgba(34, 211, 238, 0.08);
+            filter: blur(50px);
+        }
+
+        .hero-label {
+            display: inline-block;
+            padding: 9px 15px;
+            border: 1px solid #20566e;
+            border-radius: 30px;
+            background: #10283a;
+
+            color: #67e8f9;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            margin: 25px 0 15px;
+            font-size: clamp(38px, 8vw, 65px);
+            letter-spacing: -2px;
+        }
+
+        .hero h1 span {
+            color: #22d3ee;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+
+            color: #b1c2d5;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.25s;
+        }
+
+        .primary-btn {
+            color: #03151d;
+            background: #22d3ee;
+            border: 1px solid #22d3ee;
+        }
+
+        .primary-btn:hover {
+            background: #67e8f9;
+            transform: translateY(-3px);
+        }
+
+        .secondary-btn {
+            color: #d5eaff;
+            background: transparent;
+            border: 1px solid #31536c;
+        }
+
+        .secondary-btn:hover {
+            background: #15283a;
+        }
+
+        /* GENERAL SECTIONS */
+
+        .section {
+            padding-top: 65px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .section-heading h2 {
+            margin: 0 0 12px;
+            font-size: clamp(25px, 5vw, 36px);
+        }
+
+        .section-heading p {
+            max-width: 650px;
+            margin: auto;
+            color: #aab8cc;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .section-tag {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #22d3ee;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* COMMAND TERMINAL */
+
+        .terminal {
+            overflow: hidden;
+            border: 1px solid #24435b;
+            border-radius: 18px;
+            background: #0b1321;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+        }
+
+        .terminal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 17px 20px;
+            border-bottom: 1px solid #24374b;
+            background: #101c2d;
+        }
+
+        .terminal-title {
+            color: #dcecff;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .terminal-status {
+            color: #67e8f9;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        .terminal-body {
+            padding: 20px;
+        }
+
+        .terminal-intro {
+            color: #8fa4bd;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .commands-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 13px;
+        }
+
+        .command-card {
+            padding: 21px;
+            border: 1px solid #243d53;
+            border-radius: 14px;
+            background: linear-gradient(145deg, #122033, #0c1423);
+            transition: 0.25s;
+        }
+
+        .command-card:hover {
+            transform: translateY(-4px);
+            border-color: #22d3ee;
+            box-shadow: 0 8px 25px rgba(0,190,255,0.07);
+        }
+
+        .command-icon {
+            font-size: 27px;
+            margin-bottom: 13px;
+        }
+
+        .command {
+            display: inline-block;
+            padding: 6px 10px;
+            margin-bottom: 12px;
+            border: 1px solid #20566e;
+            border-radius: 7px;
+            background: rgba(34,211,238,0.08);
+
+            color: #67e8f9;
+            font-family: monospace;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .command-card h3 {
+            margin: 0 0 9px;
+            font-size: 16px;
+        }
+
+        .command-card p {
+            margin: 0;
+            color: #aab8cc;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .command-category {
+            display: inline-block;
+            margin-top: 15px;
+            color: #718ba5;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        /* INTELLIGENCE */
+
+        .intelligence-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 17px;
+        }
+
+        .info-card {
+            padding: 25px;
+            border: 1px solid #243d53;
+            border-radius: 16px;
+            background: linear-gradient(145deg, #122033, #0b1120);
+            transition: 0.25s;
+        }
+
+        .info-card:hover {
+            border-color: #22d3ee;
+            transform: translateY(-3px);
+        }
+
+        .info-icon {
+            font-size: 30px;
+            margin-bottom: 16px;
+        }
+
+        .info-card h3 {
+            margin: 0 0 11px;
+            font-size: 18px;
+        }
+
+        .info-card p {
+            margin: 0;
+            color: #aab8cc;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        /* API SECTION */
+
+        .api-panel {
+            padding: 35px;
+            border: 1px solid #20566e;
+            border-radius: 20px;
+
+            background:
+                radial-gradient(
+                    ellipse at top right,
+                    rgba(34,211,238,0.12),
+                    transparent 55%
+                ),
+                linear-gradient(145deg, #102638, #0a1120);
+        }
+
+        .api-label {
+            display: inline-block;
+            padding: 7px 12px;
+            border-radius: 20px;
+            background: rgba(34,211,238,0.09);
+            color: #67e8f9;
+            font-size: 10px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .api-panel h2 {
+            margin: 18px 0 13px;
+            font-size: clamp(25px, 5vw, 36px);
+        }
+
+        .api-panel h2 span {
+            color: #22d3ee;
+        }
+
+        .api-description {
+            color: #b1c2d5;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .api-steps {
+            display: grid;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .api-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px;
+            border: 1px solid #29455c;
+            border-radius: 12px;
+            background: rgba(5,15,28,0.5);
+        }
+
+        .step-number {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: #12374a;
+            color: #67e8f9;
+            font-weight: bold;
+        }
+
+        .api-step h3 {
+            margin: 2px 0 7px;
+            font-size: 15px;
+        }
+
+        .api-step p {
+            margin: 0;
+            color: #aab8cc;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .api-action {
+            margin-top: 25px;
+        }
+
+        .api-note {
+            margin-top: 22px;
+            padding: 15px;
+            border-left: 3px solid #22d3ee;
+            border-radius: 0 9px 9px 0;
+            background: rgba(34,211,238,0.05);
+
+            color: #9eb1c7;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        /* CLOSING CTA */
+
+        .closing {
+            margin-top: 65px;
+            padding: 40px 22px;
+            text-align: center;
+
+            border: 1px solid #20566e;
+            border-radius: 20px;
+
+            background: linear-gradient(145deg, #102638, #0a1120);
+        }
+
+        .closing h2 {
+            margin: 0 0 12px;
+            font-size: 28px;
+        }
+
+        .closing p {
+            max-width: 580px;
+            margin: 0 auto 24px;
+            color: #b1c2d5;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        /* FOOTER */
+
+        footer {
+            margin-top: 55px;
+            padding: 25px 10px 0;
+            border-top: 1px solid #202a40;
+            text-align: center;
+            color: #8492ad;
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        footer a {
+            color: #67e8f9;
+            text-decoration: none;
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 650px) {
+
+            .container {
+                padding: 22px 14px 40px;
+            }
+
+            .hero {
+                padding: 55px 17px;
+                border-radius: 18px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .commands-grid,
+            .intelligence-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding-top: 45px;
+            }
+
+            .terminal-body {
+                padding: 14px;
+            }
+
+            .command-card {
+                padding: 19px;
+            }
+
+            .api-panel {
+                padding: 24px 18px;
+            }
+
+            .closing {
+                margin-top: 45px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <canvas id="neural-bg"></canvas>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <a href="index.html" class="brand">
+
+            <img
+                src="andronex-logo.png"
+                alt="Andronex Studio"
+                class="brand-logo"
+            >
+
+            <div class="brand-name">
+                ANDRONEX
+                <span>STUDIO</span>
+            </div>
+
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="developer-lab.html">Developer Lab</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main class="container">
+
+        <a href="orvyn.html" class="back-link">
+            ← Back to Orvyn
+        </a>
+
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <span class="hero-label">
+                EXPLORE THE ORVYN ECOSYSTEM
+            </span>
+
+            <h1>
+                Beyond <span>Chat.</span>
+                <br>
+                Beyond Ordinary.
+            </h1>
+
+            <p>
+                Discover a different side of Orvyn AI.
+
+                From an interactive command ecosystem and
+                everyday productivity tools to multi-model
+                intelligence and personalised AI configuration,
+                explore the features that make Orvyn more than
+                a conventional chatbot.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#commands" class="btn primary-btn">
+                    Explore Command Mode ↓
+                </a>
+
+                <a href="#api" class="btn secondary-btn">
+                    Gemini API Configuration →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMMAND MODE -->
+
+        <section class="section" id="commands">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    01 / COMMAND ECOSYSTEM
+                </span>
+
+                <h2>Beyond Chat: Command Mode</h2>
+
+                <p>
+                    Orvyn includes dedicated slash commands
+                    that open specialised tools and experiences
+                    directly inside the application.
+                </p>
+
+            </div>
+
+
+            <div class="terminal">
+
+                <div class="terminal-header">
+
+                    <div class="terminal-title">
+                        ◉ ORVYN COMMAND TERMINAL
+                    </div>
+
+                    <div class="terminal-status">
+                        7 AVAILABLE COMMANDS
+                    </div>
+
+                </div>
+
+
+                <div class="terminal-body">
+
+                    <p class="terminal-intro">
+                        Type a command inside Orvyn to access
+                        its corresponding feature.
+                    </p>
+
+
+                    <div class="commands-grid">
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">🏀</div>
+
+                            <span class="command">/ballboy</span>
+
+                            <h3>Mini Ball Game</h3>
+
+                            <p>
+                                Take a short break with an
+                                integrated mini ball game.
+                                A little entertainment within
+                                your AI experience.
+                            </p>
+
+                            <span class="command-category">
+                                ENTERTAINMENT
+                            </span>
+
+                        </article>
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">🌍</div>
+
+                            <span class="command">/earth</span>
+
+                            <h3>Interactive 3D Earth</h3>
+
+                            <p>
+                                Explore a three-dimensional
+                                globe through an interactive
+                                visual experience.
+                            </p>
+
+                            <span class="command-category">
+                                EXPLORATION
+                            </span>
+
+                        </article>
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">⚡</div>
+
+                            <span class="command">/explain</span>
+
+                            <h3>Quick Explain</h3>
+
+                            <p>
+                                Access a faster response-oriented
+                                explanation mode for questions
+                                where speed matters.
+                            </p>
+
+                            <span class="command-category">
+                                QUICK ASSISTANCE
+                            </span>
+
+                        </article>
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">🎨</div>
+
+                            <span class="command">/imagine</span>
+
+                            <h3>AI Image Generation</h3>
+
+                            <p>
+                                Transform creative descriptions
+                                into images using Orvyn's
+                                image-generation capability.
+                            </p>
+
+                            <span class="command-category">
+                                CREATIVE INTELLIGENCE
+                            </span>
+
+                        </article>
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">🧮</div>
+
+                            <span class="command">/calc</span>
+
+                            <h3>Mini Calculator</h3>
+
+                            <p>
+                                Open a convenient calculator
+                                for everyday mathematical
+                                operations and calculations.
+                            </p>
+
+                            <span class="command-category">
+                                UTILITY
+                            </span>
+
+                        </article>
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">📝</div>
+
+                            <span class="command">/notes</span>
+
+                            <h3>Notes Application</h3>
+
+                            <p>
+                                Create and manage notes
+                                without leaving your
+                                Orvyn experience.
+                            </p>
+
+                            <span class="command-category">
+                                PRODUCTIVITY
+                            </span>
+
+                        </article>
+
+
+                        <article class="command-card">
+
+                            <div class="command-icon">📅</div>
+
+                            <span class="command">/schedule</span>
+
+                            <h3>Task Scheduler</h3>
+
+                            <p>
+                                Organise your activities
+                                and schedule tasks through
+                                Orvyn's productivity tools.
+                            </p>
+
+                            <span class="command-category">
+                                TIME MANAGEMENT
+                            </span>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTELLIGENCE -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    02 / INTELLIGENCE
+                </span>
+
+                <h2>Intelligence Beyond Responses</h2>
+
+                <p>
+                    Orvyn explores multiple dimensions of
+                    AI assistance, combining conversational
+                    capabilities with contextual intelligence.
+                </p>
+
+            </div>
+
+
+            <div class="intelligence-grid">
+
+
+                <article class="info-card">
+
+                    <div class="info-icon">🧠</div>
+
+                    <h3>Memory & Personalisation</h3>
+
+                    <p>
+                        Contextual memory and personalisation
+                        help Orvyn maintain continuity across
+                        conversations and adapt responses
+                        to user preferences.
+                    </p>
+
+                </article>
+
+
+                <article class="info-card">
+
+                    <div class="info-icon">⚙️</div>
+
+                    <h3>Multi-Model Intelligence</h3>
+
+                    <p>
+                        Different AI models can be integrated
+                        for different tasks, exploring the
+                        balance between response quality,
+                        speed and model availability.
+                    </p>
+
+                </article>
+
+
+                <article class="info-card">
+
+                    <div class="info-icon">🌐</div>
+
+                    <h3>Research Capabilities</h3>
+
+                    <p>
+                        Research-oriented functionality
+                        explores external information
+                        retrieval and more informed
+                        responses.
+                    </p>
+
+                </article>
+
+
+                <article class="info-card">
+
+                    <div class="info-icon">💬</div>
+
+                    <h3>Adaptive Personality</h3>
+
+                    <p>
+                        A recognisable conversational
+                        personality and adaptable communication
+                        style make interactions more
+                        approachable and engaging.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTIVITY -->
+
+        <section class="section">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    03 / EVERYDAY UTILITIES
+                </span>
+
+                <h2>Your Tools, One Ecosystem</h2>
+
+                <p>
+                    Orvyn brings together conversational
+                    assistance and useful built-in tools
+                    in a mobile-oriented experience.
+                </p>
+
+            </div>
+
+
+            <div class="story-box"
+                 style="padding:27px;border-left:3px solid #22d3ee;border-radius:0 15px 15px 0;background:rgba(34,211,238,0.045);">
+
+                <h3>Designed for Everyday Use</h3>
+
+                <p style="color:#b1c2d5;font-size:14px;line-height:1.9;">
+
+                    Need to calculate something? Use
+                    <strong>/calc</strong>.
+
+                    Want to organise your thoughts? Open
+                    <strong>/notes</strong>.
+
+                    Planning your day? Use
+                    <strong>/schedule</strong>.
+
+                    Looking for a creative outlet?
+                    Try <strong>/imagine</strong>.
+
+                    Or simply explore the world through
+                    <strong>/earth</strong>.
+
+                </p>
+
+                <p style="color:#aab8cc;font-size:13px;line-height:1.8;">
+                    These commands represent Orvyn's
+                    approach to bringing multiple useful
+                    experiences into one application.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- API CONFIGURATION -->
+
+        <section class="section" id="api">
+
+            <div class="api-panel">
+
+                <span class="api-label">
+                    PERSONAL AI CONFIGURATION
+                </span>
+
+                <h2>
+                    Your AI. <span>Your Configuration.</span>
+                </h2>
+
+                <p class="api-description">
+
+                    Orvyn provides an option to insert your
+                    own Gemini API key, allowing users to
+                    configure their AI access using their
+                    own API credentials.
+
+                    This provides an additional level of
+                    flexibility for users who want to
+                    configure their AI experience.
+
+                </p>
+
+
+                <div class="api-steps">
+
+
+                    <div class="api-step">
+
+                        <div class="step-number">01</div>
+
+                        <div>
+
+                            <h3>Access API Configuration</h3>
+
+                            <p>
+                                Open the dedicated API key
+                                section inside the Orvyn
+                                application.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="api-step">
+
+                        <div class="step-number">02</div>
+
+                        <div>
+
+                            <h3>Insert Your Gemini API Key</h3>
+
+                            <p>
+                                Enter your Gemini API key
+                                in the provided input section
+                                to configure your AI access.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="api-step">
+
+                        <div class="step-number">03</div>
+
+                        <div>
+
+                            <h3>Need a Free API Key?</h3>
+
+                            <p>
+                                Users can contact the Andronex
+                                Studio operator through the
+                                official Contact page to
+                                request a free Gemini API key.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="api-action">
+
+                    <a href="contact.html"
+                       class="btn primary-btn">
+                        Contact the Operator →
+                    </a>
+
+                </div>
+
+
+                <div class="api-note">
+
+                    <strong>API Usage & Security:</strong>
+
+                    Free API key requests are subject
+                    to availability and applicable usage
+                    limits. API access may have quotas
+                    or other restrictions.
+
+                    Keep your API key private. Never
+                    publish it on websites, public
+                    repositories or screenshots.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+
+        <section class="closing">
+
+            <span class="section-tag">
+                EXPERIENCE ORVYN
+            </span>
+
+            <h2>Ready to Explore?</h2>
+
+            <p>
+                Discover the evolving AI experience
+                developed by Andronex Studio.
+                Explore its commands, experiment with
+                its capabilities and experience
+                AI beyond ordinary conversations.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="orvyn.html"
+                   class="btn primary-btn">
+                    Explore Orvyn →
+                </a>
+
+                <a href="products.html"
+                   class="btn secondary-btn">
+                    Other Andronex Projects
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>
+                <strong>ANDRONEX STUDIO</strong>
+            </p>
+
+            <p>
+                Building Intelligence. Shaping Tomorrow.
+            </p>
+
+            <p>
+                <a href="index.html">Home</a>
+                &nbsp; | &nbsp;
+                <a href="orvyn.html">Orvyn</a>
+                &nbsp; | &nbsp;
+                <a href="contact.html">Contact</a>
+            </p>
+
+            <p>
+                © 2026 Andronex Studio. All rights reserved.
+            </p>
+
+            <p>
+                Orvyn is an evolving independent AI project.
+                Features and availability may vary between builds.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
